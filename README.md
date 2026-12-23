@@ -60,9 +60,21 @@
       <p>Tempo und Restzeit auf einen Blick, mit Pause und Fortsetzen. Dateien bis 64 MB prüft der Virenschutz von Windows schon vor dem Speichern.</p>
     </td>
   </tr>
+  <tr>
+    <td valign="top">
+      <img src="bilder/passwoerter.webp" width="100%" alt="Frage „Passwort speichern?“ nach einer Anmeldung und die Auswahl der gespeicherten Namen">
+      <h3>Passwörter gut verwahrt</h3>
+      <p>Nach einer Anmeldung fragt Molesto, ob es das Passwort speichern soll, und bietet es dir beim nächsten Mal an. Bevor es ein Passwort zeigt, fragt Windows nach deinem Kennwort oder deiner PIN.</p>
+    </td>
+    <td valign="top">
+      <img src="bilder/umzug.webp" width="100%" alt="Der Helfer übernimmt Lesezeichen aus Chrome, Edge und Firefox">
+      <h3>Umziehen mit Helfer</h3>
+      <p>Der Helfer holt auf Wunsch Lesezeichen und Passwörter aus Chrome, Edge und Firefox und erklärt das Wichtigste. Beides kannst du für einen anderen Browser wieder exportieren.</p>
+    </td>
+  </tr>
 </table>
 
-**Außerdem dabei:** private Fenster, gespeicherte Sitzungen, Webseiten als eigene App, Passwörter speichern, Lesezeichen aus Chrome, Edge, Brave oder einer HTML-Datei übernehmen, eigener Aufgaben-Manager, QR-Code für jede Adresse und sechs Suchmaschinen zur Auswahl.
+**Außerdem dabei:** private Fenster, gespeicherte Sitzungen, Webseiten als eigene App, Lesezeichen aus Brave oder einer HTML-Datei übernehmen, eigener Aufgaben-Manager, QR-Code für jede Adresse und sechs Suchmaschinen zur Auswahl.
 
 ## Installieren
 
@@ -84,7 +96,7 @@ Tabs, Lesezeichen und Einstellungen hat in beiden Fällen jedes Windows-Konto f�
 
 ## Datenschutz
 
-Verlauf, Lesezeichen und Einstellungen liegen auf deinem PC in deinem Windows-Konto. Diese Stellen fragt Molesto zusätzlich zu den Webseiten, die du öffnest:
+Passwörter, Lesezeichen und Verlauf liegen verschlüsselt auf deinem PC und lassen sich nur mit deinem Windows-Konto öffnen. Diese Stellen fragt Molesto zusätzlich zu den Webseiten, die du öffnest:
 
 | Wofür | Wer wird gefragt | Wann |
 | --- | --- | --- |
@@ -93,9 +105,9 @@ Verlauf, Lesezeichen und Einstellungen liegen auf deinem PC in deinem Windows-Ko
 | Nachrichten | die Redaktionen, die du ausgewählt hast | erst nach deiner Auswahl |
 | Werbeliste | GitHub | nur wenn du sie lädst |
 | DNS | dein Windows oder der Anbieter, den du einträgst | beim Öffnen von Webseiten |
-| Anonymes Mitzählen | Google Firebase | nur nach deinem „Ja“ |
+| Anonymes Mitzählen | Google Firebase | alle fünf Minuten, abschaltbar in den Einstellungen |
 
-Beim Mitzählen sendet Molesto alle fünf Minuten „einer mehr“ und die Version, ohne Namen, Kennung oder besuchte Seiten. Google sieht dabei wie bei jedem Abruf die IP-Adresse, der Zähler speichert sie nicht. Für WebView2, das die Webseiten anzeigt, gelten die [Datenschutzhinweise von Microsoft](https://privacy.microsoft.com/de-de/privacystatement).
+Das Mitzählen zeigt, wie viele Molesto gerade offen sind. Gesendet werden nur „einer mehr“ und die Version, ohne Namen, Kennung oder besuchte Seiten. Google sieht dabei wie bei jedem Abruf die IP-Adresse, der Zähler speichert sie nicht. Für WebView2, das die Webseiten anzeigt, gelten die [Datenschutzhinweise von Microsoft](https://privacy.microsoft.com/de-de/privacystatement).
 
 ## Für Administratoren
 
@@ -113,7 +125,7 @@ Beim Mitzählen sendet Molesto alle fünf Minuten „einer mehr“ und die Versi
 | Programm | für alle `C:\Program Files\Nictec93\Molesto`, für ein Konto `%LOCALAPPDATA%\Programs\Molesto Browser` |
 | Daten | `%LOCALAPPDATA%\Molesto\Browser` in jedem Windows-Konto, sie bleiben beim Aktualisieren und Entfernen erhalten |
 | Voraussetzung | Microsoft Edge WebView2 Runtime. Bei Windows 11 ist sie dabei, auf einem Server vorher installieren oder `--with-runtime` angeben. |
-| Mitzählen festlegen | `HKLM\Software\Policies\Molesto\Browser`, DWORD `UsageCount`: `1` zählt, `0` zählt nie. Molesto fragt dann nicht mehr. |
+| Mitzählen festlegen | `HKLM\Software\Policies\Molesto\Browser`, DWORD `UsageCount`: `0` zählt nie, `1` zählt immer. Der Schalter in den Einstellungen ist dann gesperrt. |
 
 Jede Version wird vor der Veröffentlichung automatisch auf Windows Server 2022 geprüft: Update von älteren Versionen, Installation für alle und für ein Konto, Entfernen, Start und ein Rundgang mit echter Maus durch die Oberfläche.
 
@@ -122,6 +134,7 @@ Jede Version wird vor der Veröffentlichung automatisch auf Windows Server 2022 
 ## Gut zu wissen
 
 - Das Setup ist nicht signiert und installiert auch kein Zertifikat. Deshalb der Hinweis von Windows beim ersten Start.
+- Setzt ein Administrator das Kennwort eines lokalen Windows-Kontos zurück, kann Windows die verschlüsselten Passwörter, Lesezeichen und den Verlauf nicht mehr öffnen. Exportiere Wichtiges vorher.
 - Downloads von unverschlüsselten `http`-Seiten lehnt Molesto ab.
 - Hier liegen die fertigen Setups. Der Quellcode ist nicht öffentlich.
 
