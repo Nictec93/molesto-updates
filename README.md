@@ -13,7 +13,7 @@
   <a href="https://github.com/Nictec93/molesto-updates/releases"><img src="bilder/neu.svg" height="52" alt="Was ist neu?"></a>
 </p>
 
-<p align="center">Windows 11 &nbsp;·&nbsp; 64 Bit &nbsp;·&nbsp; deutsche Oberfläche &nbsp;·&nbsp; ohne Administratorrechte</p>
+<p align="center">Windows 11 &nbsp;·&nbsp; 64 Bit &nbsp;·&nbsp; deutsche Oberfläche &nbsp;·&nbsp; für alle Benutzer oder nur für dich</p>
 
 <br>
 
@@ -68,12 +68,19 @@
 
 1. **[Setup herunterladen](https://github.com/Nictec93/molesto-updates/releases/latest)**, das ist die Datei `Molesto-Setup-…-x64.exe`.
 2. Setup starten. Windows zeigt einmal „Der Computer wurde durch Windows geschützt“, weil das Setup keine Signatur hat. Mit **Weitere Informationen** und **Trotzdem ausführen** geht es weiter.
-3. Auf **Installieren** klicken. Molesto steht danach im Startmenü.
+3. Auswählen, für wen Molesto eingerichtet wird, und auf **Installieren** klicken. Molesto steht danach im Startmenü.
+
+| Auswahl im Setup | Administratorrechte | Updates |
+| --- | --- | --- |
+| **Für alle Benutzer** (vorausgewählt) | beim Installieren und bei jedem Update | mit einem Klick, nie von selbst |
+| **Nur für mich** | nicht nötig | auf Wunsch automatisch |
+
+Tabs, Lesezeichen und Einstellungen hat in beiden Fällen jedes Windows-Konto für sich. Eine vorhandene Installation im eigenen Konto zieht beim Wechsel zu „Für alle Benutzer“ von selbst um, deine Daten bleiben erhalten.
 
 > [!TIP]
 > So prüfst du, ob die Datei unverändert angekommen ist: PowerShell im Ordner „Downloads“ öffnen und `Get-FileHash Molesto-Setup-*-x64.exe` eingeben. Der Wert muss mit dem SHA-256 im [Text der Version](https://github.com/Nictec93/molesto-updates/releases/latest) übereinstimmen.
 
-**Updates** findet Molesto danach selbst. Unter **Einstellungen > Updates** legst du fest, ob sie automatisch installiert werden und ob du auch Testversionen bekommst.
+**Updates** findet Molesto danach selbst. Unter **Einstellungen > Updates** installierst du sie und legst fest, ob du auch Testversionen bekommst.
 
 ## Datenschutz
 
@@ -99,14 +106,16 @@ Beim Mitzählen sendet Molesto alle fünf Minuten „einer mehr“ und die Versi
 
 | Thema | So geht es |
 | --- | --- |
-| Still installieren | `Molesto-Setup-<Version>-x64.exe --quiet` im Konto des Benutzers starten, ohne erhöhte Rechte |
-| Still entfernen | `"%LOCALAPPDATA%\Programs\Molesto Browser\Molesto-Setup-x64.exe" --uninstall --quiet` |
-| Programm | `%LOCALAPPDATA%\Programs\Molesto Browser` |
-| Daten | `%LOCALAPPDATA%\Molesto\Browser`, sie bleiben beim Aktualisieren und Entfernen erhalten |
-| Voraussetzung | Microsoft Edge WebView2 Runtime. Bei Windows 11 ist sie dabei, auf einem Server vorher installieren. |
+| Still für alle installieren oder aktualisieren | `Molesto-Setup-<Version>-x64.exe --quiet --all-users` mit Administratorrechten starten |
+| Dazu wahlweise | `--desktop` legt eine Verknüpfung auf den Desktop aller Benutzer, `--with-runtime` lädt WebView2 von Microsoft, falls es fehlt |
+| Still für alle entfernen | `"C:\Program Files\Nictec93\Molesto\Molesto-Setup-x64.exe" --uninstall --quiet` mit Administratorrechten starten |
+| Still nur für ein Konto | `Molesto-Setup-<Version>-x64.exe --quiet` im Konto des Benutzers starten, ohne erhöhte Rechte |
+| Programm | für alle `C:\Program Files\Nictec93\Molesto`, für ein Konto `%LOCALAPPDATA%\Programs\Molesto Browser` |
+| Daten | `%LOCALAPPDATA%\Molesto\Browser` in jedem Windows-Konto, sie bleiben beim Aktualisieren und Entfernen erhalten |
+| Voraussetzung | Microsoft Edge WebView2 Runtime. Bei Windows 11 ist sie dabei, auf einem Server vorher installieren oder `--with-runtime` angeben. |
 | Mitzählen festlegen | `HKLM\Software\Policies\Molesto\Browser`, DWORD `UsageCount`: `1` zählt, `0` zählt nie. Molesto fragt dann nicht mehr. |
 
-Jede Version wird vor der Veröffentlichung automatisch auf Windows Server 2022 geprüft: Update von älteren Versionen, neue Installation, Start und ein Rundgang mit echter Maus durch die Oberfläche.
+Jede Version wird vor der Veröffentlichung automatisch auf Windows Server 2022 geprüft: Update von älteren Versionen, Installation für alle und für ein Konto, Entfernen, Start und ein Rundgang mit echter Maus durch die Oberfläche.
 
 </details>
 
