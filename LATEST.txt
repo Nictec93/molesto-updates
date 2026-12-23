@@ -1,1 +1,1 @@
-windows-v2.3.0-test.2
+windows-v2.3.0
