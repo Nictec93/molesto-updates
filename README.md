@@ -13,7 +13,7 @@
   <a href="https://github.com/Nictec93/molesto-updates/releases"><img src="bilder/neu.svg" height="52" alt="Was ist neu?"></a>
 </p>
 
-<p align="center"><sub>Windows 11 &nbsp;·&nbsp; 64 Bit &nbsp;·&nbsp; deutsche Oberfläche &nbsp;·&nbsp; ohne Administratorrechte</sub></p>
+<p align="center">Windows 11 &nbsp;·&nbsp; 64 Bit &nbsp;·&nbsp; deutsche Oberfläche &nbsp;·&nbsp; ohne Administratorrechte</p>
 
 <br>
 
@@ -118,4 +118,4 @@ Jede Version wird vor der Veröffentlichung automatisch auf Windows Server 2022 
 
 <br>
 
-<p align="center"><sub>Schriften Inter und Inter Tight unter der SIL Open Font License. Microsoft Edge WebView2 ist ein Produkt von Microsoft. Genannte Namen gehören ihren Inhabern.</sub></p>
+<p align="center">Schriften Inter und Inter Tight unter der SIL Open Font License. Microsoft Edge WebView2 ist ein Produkt von Microsoft. Genannte Namen gehören ihren Inhabern.</p>
