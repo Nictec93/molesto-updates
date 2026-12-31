@@ -52,7 +52,7 @@
     <td valign="top">
       <img src="bilder/nachrichten.webp" width="100%" alt="Auswahl der Nachrichtenquellen, von tagesschau bis kicker">
       <h3>Nachrichten nach deiner Wahl</h3>
-      <p>Zehn Redaktionen stehen zur Auswahl. Molesto holt ihre Schlagzeilen direkt aus den offenen Feeds, und erst nachdem du dich für eine entschieden hast.</p>
+      <p>Zehn Redaktionen stehen zur Auswahl. Molesto holt ihre Schlagzeilen direkt aus den offenen Feeds, und erst nachdem du dich für eine entschieden hast. Wie viel Platz sie unter den Tabs bekommen, stellst du mit der Maus ein.</p>
     </td>
     <td valign="top">
       <img src="bilder/downloads.webp" width="100%" alt="Download-Menü mit Geschwindigkeit, Fortschritt und fertiger Datei">
